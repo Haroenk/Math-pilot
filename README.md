@@ -1,2 +1,2 @@
 # Math-pilot
-Very first time using Git-hub and first exposure to coding in general.
+My first exposure to coding and using GIt-Hub.
